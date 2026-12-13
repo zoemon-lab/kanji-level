@@ -1,0 +1,27 @@
+{
+  "name": "カンジレベル｜レベル別の漢字練習",
+  "short_name": "カンジレベル",
+  "description": "レベル：Lv1（小1）〜Lv9（中3・入試）の9段階、各30語（ぜんぶで270語）。練習のしかた：読み（ひらがなで入力→自動で○✕）／書き（読みを見て、画面に指やペンで書く→答えを見て自分で○✕）／4択（読み・漢字）。マスター：読み・書きそ",
+  "id": "/kanji-level/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b91c1c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
